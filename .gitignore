@@ -1,0 +1,13 @@
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
+~$*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local tool/cache folders
+.DS_Store
